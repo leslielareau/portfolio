@@ -1,0 +1,1 @@
+Portfolio V3.1 preview. Extract all files and open index.html. Intended GitHub Pages URL: https://leslielareau.github.io/portfolio/. LinkedIn added. Confirm public email and complete privacy and browser checks before publishing. No deployment performed.
